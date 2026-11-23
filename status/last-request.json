@@ -1,19 +1,19 @@
 {
-  "requested_at": "2026-11-09T11:42:58.057861+00:00",
+  "requested_at": "2026-11-23T12:59:37.724650+00:00",
   "recipe": "https://code.launchpad.net/~freetogo/+recipe/amule-weekly",
   "archive": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly",
   "builds": [
     {
       "series": "noble",
-      "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4112372"
+      "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4118937"
     },
     {
       "series": "resolute",
-      "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4112373"
+      "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4118938"
     },
     {
       "series": "stonking",
-      "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4112374"
+      "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4118939"
     }
   ]
 }
