@@ -1,84 +1,73 @@
 {
   "request": {
-    "requested_at": "2026-11-09T11:42:58.057861+00:00",
+    "requested_at": "2026-11-23T12:59:37.724650+00:00",
     "archive": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly",
     "builds": [
       {
         "series": "noble",
-        "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4112372"
+        "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4118937"
       },
       {
         "series": "resolute",
-        "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4112373"
+        "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4118938"
       },
       {
         "series": "stonking",
-        "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4112374"
+        "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4118939"
       }
     ]
   },
-  "complete": true,
+  "complete": false,
   "builds": [
     {
       "series": "noble",
-      "recipe_build": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4112372",
-      "published": true,
+      "recipe_build": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4118937",
+      "published": false,
       "binary_builds": [
         {
-          "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+build/33952118",
+          "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+build/34004658",
           "state": "Successfully built",
-          "log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+build/33952118/+files/buildlog_ubuntu-noble-amd64.amule-weekly_3.1.0+git202611091819~ubuntu24.04.1_BUILDING.txt.gz",
+          "log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+build/34004658/+files/buildlog_ubuntu-noble-amd64.amule-weekly_3.1.0+git202611231319~ubuntu24.04.1_BUILDING.txt.gz",
           "architecture": "amd64"
         }
       ],
       "recipe_state": "Successfully built",
-      "build_log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4112372/+files/buildlog.txt.gz",
+      "build_log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4118937/+files/buildlog.txt.gz",
       "upload_log": null,
-      "version": "3.1.0+git202611091819~ubuntu24.04.1",
+      "version": "3.1.0+git202611231319~ubuntu24.04.1",
       "source_states": [
         "Published"
       ],
-      "stage": "Published in PPA and APT index",
-      "apt_index": "https://ppa.launchpadcontent.net/freetogo/amule-weekly/ubuntu/dists/noble/main/binary-amd64/Packages.gz"
+      "stage": "Waiting for APT index",
+      "apt_index": "https://ppa.launchpadcontent.net/freetogo/amule-weekly/ubuntu/dists/noble/main/binary-amd64/Packages.gz",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "series": "resolute",
-      "recipe_build": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4112373",
-      "published": true,
-      "binary_builds": [
-        {
-          "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+build/33952141",
-          "state": "Successfully built",
-          "log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+build/33952141/+files/buildlog_ubuntu-resolute-amd64.amule-weekly_3.1.0+git202611091821~ubuntu26.04.1_BUILDING.txt.gz",
-          "architecture": "amd64"
-        }
-      ],
-      "recipe_state": "Successfully built",
-      "build_log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4112373/+files/buildlog.txt.gz",
+      "recipe_build": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4118938",
+      "published": false,
+      "binary_builds": [],
+      "recipe_state": "Failed to build",
+      "build_log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4118938/+files/buildlog.txt.gz",
       "upload_log": null,
-      "version": "3.1.0+git202611091821~ubuntu26.04.1",
-      "source_states": [
-        "Published"
-      ],
-      "stage": "Published in PPA and APT index",
-      "apt_index": "https://ppa.launchpadcontent.net/freetogo/amule-weekly/ubuntu/dists/resolute/main/binary-amd64/Packages.gz"
+      "error": "Recipe build: Failed to build"
     },
     {
       "series": "stonking",
-      "recipe_build": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4112374",
+      "recipe_build": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4118939",
       "published": true,
       "binary_builds": [
         {
-          "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+build/33952139",
+          "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+build/34004659",
           "state": "Successfully built",
-          "log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+build/33952139/+files/buildlog_ubuntu-stonking-amd64.amule-weekly_3.1.0+git202611091821~ubuntu26.10.1_BUILDING.txt.gz",
+          "log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+build/34004659/+files/buildlog_ubuntu-stonking-amd64.amule-weekly_3.1.0+git202611231319~ubuntu26.10.1_BUILDING.txt.gz",
           "architecture": "amd64"
         }
       ],
       "recipe_state": "Successfully built",
-      "build_log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4112374/+files/buildlog.txt.gz",
+      "build_log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4118939/+files/buildlog.txt.gz",
       "upload_log": null,
-      "version": "3.1.0+git202611091821~ubuntu26.10.1",
+      "version": "3.1.0+git202611231319~ubuntu26.10.1",
       "source_states": [
         "Published"
       ],
@@ -86,5 +75,5 @@
       "apt_index": "https://ppa.launchpadcontent.net/freetogo/amule-weekly/ubuntu/dists/stonking/main/binary-amd64/Packages.gz"
     }
   ],
-  "updated_at": "2026-11-10T07:37:04.477086+00:00"
+  "updated_at": "2026-11-23T19:24:48.616999+00:00"
 }
