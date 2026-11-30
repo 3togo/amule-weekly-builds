@@ -1,19 +1,19 @@
 {
   "request": {
-    "requested_at": "2026-11-23T12:59:37.724650+00:00",
+    "requested_at": "2026-11-30T13:52:45.519970+00:00",
     "archive": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly",
     "builds": [
       {
         "series": "noble",
-        "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4118937"
+        "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4121997"
       },
       {
         "series": "resolute",
-        "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4118938"
+        "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4121998"
       },
       {
         "series": "stonking",
-        "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4118939"
+        "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4121999"
       }
     ]
   },
@@ -21,31 +21,57 @@
   "builds": [
     {
       "series": "noble",
-      "recipe_build": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4118937",
+      "recipe_build": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4121997",
       "published": false,
       "binary_builds": [],
-      "error": "TimeoutError: The read operation timed out"
+      "recipe_state": "Currently building",
+      "build_log": null,
+      "upload_log": null,
+      "stage": "Waiting for source build"
     },
     {
       "series": "resolute",
-      "recipe_build": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4118938",
+      "recipe_build": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4121998",
       "published": false,
-      "binary_builds": [],
-      "recipe_state": "Failed to build",
-      "build_log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4118938/+files/buildlog.txt.gz",
+      "binary_builds": [
+        {
+          "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+build/34035452",
+          "state": "Failed to build",
+          "log": null,
+          "architecture": "amd64"
+        }
+      ],
+      "recipe_state": "Successfully built",
+      "build_log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4121998/+files/buildlog.txt.gz",
       "upload_log": null,
-      "error": "Recipe build: Failed to build"
+      "version": "3.1.0+git202611301359~ubuntu26.04.1",
+      "source_states": [
+        "Pending"
+      ],
+      "stage": "Waiting for binary builds and publication",
+      "error": "Binary build: Failed to build"
     },
     {
       "series": "stonking",
-      "recipe_build": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4118939",
+      "recipe_build": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4121999",
       "published": false,
-      "binary_builds": [],
+      "binary_builds": [
+        {
+          "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+build/34035468",
+          "state": "Successfully built",
+          "log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+build/34035468/+files/buildlog_ubuntu-stonking-amd64.amule-weekly_3.1.0+git202611301416~ubuntu26.10.1_BUILDING.txt.gz",
+          "architecture": "amd64"
+        }
+      ],
       "recipe_state": "Successfully built",
-      "build_log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4118939/+files/buildlog.txt.gz",
+      "build_log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4121999/+files/buildlog.txt.gz",
       "upload_log": null,
-      "error": "URLError: <urlopen error _ssl.c:983: The handshake operation timed out>"
+      "version": "3.1.0+git202611301416~ubuntu26.10.1",
+      "source_states": [
+        "Pending"
+      ],
+      "stage": "Waiting for binary builds and publication"
     }
   ],
-  "updated_at": "2026-11-30T03:52:30.623834+00:00"
+  "updated_at": "2026-11-30T14:37:56.631482+00:00"
 }
