@@ -54,7 +54,7 @@
     {
       "series": "stonking",
       "recipe_build": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4121999",
-      "published": true,
+      "published": false,
       "binary_builds": [
         {
           "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+build/34035468",
@@ -70,9 +70,10 @@
       "source_states": [
         "Published"
       ],
-      "stage": "Published in PPA and APT index",
-      "apt_index": "https://ppa.launchpadcontent.net/freetogo/amule-weekly/ubuntu/dists/stonking/main/binary-amd64/Packages.gz"
+      "stage": "Waiting for APT index",
+      "apt_index": "https://ppa.launchpadcontent.net/freetogo/amule-weekly/ubuntu/dists/stonking/main/binary-amd64/Packages.gz",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "updated_at": "2026-12-01T23:45:17.765459+00:00"
+  "updated_at": "2026-12-03T19:58:49.537665+00:00"
 }
