@@ -55,25 +55,12 @@
       "series": "stonking",
       "recipe_build": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4121999",
       "published": false,
-      "binary_builds": [
-        {
-          "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+build/34035468",
-          "state": "Successfully built",
-          "log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+build/34035468/+files/buildlog_ubuntu-stonking-amd64.amule-weekly_3.1.0+git202611301416~ubuntu26.10.1_BUILDING.txt.gz",
-          "architecture": "amd64"
-        }
-      ],
+      "binary_builds": [],
       "recipe_state": "Successfully built",
       "build_log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4121999/+files/buildlog.txt.gz",
       "upload_log": null,
-      "version": "3.1.0+git202611301416~ubuntu26.10.1",
-      "source_states": [
-        "Published"
-      ],
-      "stage": "Waiting for APT index",
-      "apt_index": "https://ppa.launchpadcontent.net/freetogo/amule-weekly/ubuntu/dists/stonking/main/binary-amd64/Packages.gz",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "error": "TimeoutError: The read operation timed out"
     }
   ],
-  "updated_at": "2026-12-03T19:58:49.537665+00:00"
+  "updated_at": "2026-12-04T10:16:38.577737+00:00"
 }
