@@ -24,9 +24,6 @@
       "recipe_build": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4124991",
       "published": false,
       "binary_builds": [],
-      "recipe_state": "Successfully built",
-      "build_log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4124991/+files/buildlog.txt.gz",
-      "upload_log": null,
       "error": "TimeoutError: The read operation timed out"
     },
     {
@@ -50,5 +47,5 @@
       "error": "Recipe build: Failed to build"
     }
   ],
-  "updated_at": "2026-12-09T02:08:14.735970+00:00"
+  "updated_at": "2026-12-09T14:47:12.328293+00:00"
 }
