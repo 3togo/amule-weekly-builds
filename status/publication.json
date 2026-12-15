@@ -1,19 +1,19 @@
 {
   "request": {
-    "requested_at": "2026-12-07T13:41:01.744873+00:00",
+    "requested_at": "2026-12-14T19:29:40.835447+00:00",
     "archive": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly",
     "builds": [
       {
         "series": "noble",
-        "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4124991"
+        "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4128860"
       },
       {
         "series": "resolute",
-        "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4124992"
+        "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4128861"
       },
       {
         "series": "stonking",
-        "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4124993"
+        "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4128862"
       }
     ]
   },
@@ -21,20 +21,30 @@
   "builds": [
     {
       "series": "noble",
-      "recipe_build": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4124991",
+      "recipe_build": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4128860",
+      "published": false,
+      "binary_builds": [],
+      "recipe_state": "Failed to build",
+      "build_log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4128860/+files/buildlog.txt.gz",
+      "upload_log": null,
+      "error": "Recipe build: Failed to build"
+    },
+    {
+      "series": "resolute",
+      "recipe_build": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4128861",
       "published": false,
       "binary_builds": [
         {
-          "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+build/34084394",
+          "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+build/34125061",
           "state": "Failed to build",
-          "log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+build/34084394/+files/buildlog_ubuntu-noble-amd64.amule-weekly_3.1.0+git202612071353~ubuntu24.04.1_BUILDING.txt.gz",
+          "log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+build/34125061/+files/buildlog_ubuntu-resolute-amd64.amule-weekly_3.1.0+git202612141936~ubuntu26.04.1_BUILDING.txt.gz",
           "architecture": "amd64"
         }
       ],
       "recipe_state": "Successfully built",
-      "build_log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4124991/+files/buildlog.txt.gz",
+      "build_log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4128861/+files/buildlog.txt.gz",
       "upload_log": null,
-      "version": "3.1.0+git202612071353~ubuntu24.04.1",
+      "version": "3.1.0+git202612141936~ubuntu26.04.1",
       "source_states": [
         "Published"
       ],
@@ -42,25 +52,27 @@
       "error": "Binary build: Failed to build"
     },
     {
-      "series": "resolute",
-      "recipe_build": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4124992",
-      "published": false,
-      "binary_builds": [],
-      "recipe_state": "Failed to build",
-      "build_log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4124992/+files/buildlog.txt.gz",
-      "upload_log": null,
-      "error": "Recipe build: Failed to build"
-    },
-    {
       "series": "stonking",
-      "recipe_build": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4124993",
+      "recipe_build": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4128862",
       "published": false,
-      "binary_builds": [],
-      "recipe_state": "Failed to build",
-      "build_log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4124993/+files/buildlog.txt.gz",
+      "binary_builds": [
+        {
+          "url": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+build/34125091",
+          "state": "Failed to build",
+          "log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+build/34125091/+files/buildlog_ubuntu-stonking-amd64.amule-weekly_3.1.0+git202612141937~ubuntu26.10.1_BUILDING.txt.gz",
+          "architecture": "amd64"
+        }
+      ],
+      "recipe_state": "Successfully built",
+      "build_log": "https://launchpad.net/~freetogo/+archive/ubuntu/amule-weekly/+recipebuild/4128862/+files/buildlog.txt.gz",
       "upload_log": null,
-      "error": "Recipe build: Failed to build"
+      "version": "3.1.0+git202612141937~ubuntu26.10.1",
+      "source_states": [
+        "Published"
+      ],
+      "stage": "Waiting for amd64 binary publication",
+      "error": "Binary build: Failed to build"
     }
   ],
-  "updated_at": "2026-12-10T05:18:19.321841+00:00"
+  "updated_at": "2026-12-15T09:27:55.938617+00:00"
 }
